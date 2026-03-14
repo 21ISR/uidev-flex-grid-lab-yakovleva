@@ -49,6 +49,8 @@ body {
     padding: 10px;
     grid-column: 2/4;
     grid-row: 2;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Сообщения */
@@ -58,7 +60,9 @@ body {
     padding: 10px;
     margin-bottom: 10px;
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: start;
+    flex-grow: 2;
 }
 
 /* Отдельное сообщение */
@@ -66,6 +70,10 @@ body {
     background: #cce5ff;
     padding: 5px;
     border-radius: 5px;
+}
+
+.message--foreign {
+    align-self: flex-end;
 }
 
 /* Поле ввода */
